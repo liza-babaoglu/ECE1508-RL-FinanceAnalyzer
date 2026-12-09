@@ -23,9 +23,9 @@ def main():
     ap.add_argument("--algo", choices=["ppo", "dqn"], default="ppo")
     args = ap.parse_args()
 
-    prices_dir = config.PROJECT_ROOT / "data"
-    train_prices = pd.read_csv(prices_dir / "train.csv", index_col=0, parse_dates=True)
-    val_prices = pd.read_csv(prices_dir / "val.csv", index_col=0, parse_dates=True)
+    prices_dir = config.PROCESSED_DATA_DIR
+    train_prices = pd.read_csv(prices_dir / "train_prices.csv", index_col=0, parse_dates=True)
+    val_prices = pd.read_csv(prices_dir / "val_prices.csv", index_col=0, parse_dates=True)
 
     # Training env: random 252-day episodes inside 2008-2018
     # PPO: continuous weights (PortfolioEnv), DQN: pick 1 of 29 portfolios (DiscretePortfolioEnv)
