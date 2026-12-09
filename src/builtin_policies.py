@@ -1,12 +1,13 @@
 # use this:
 # python -m src.builtin_policies --algo ppo
+# python -m src.builtin_policies --algo sac
 # python -m src.builtin_policies --algo dqn
 
 import argparse
 from datetime import datetime
 import os
 import pandas as pd
-from stable_baselines3 import DQN, PPO # can easily add more i think, but lets do research into how they work for the report
+from stable_baselines3 import DQN, PPO, SAC
 if __package__:
     from .data import config
     from .data.env import DiscretePortfolioEnv, PortfolioEnv
@@ -20,7 +21,7 @@ SEED = 42
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--algo", choices=["ppo", "dqn"], default="ppo")
+    ap.add_argument("--algo", choices=["ppo", "dqn", "sac"], default="ppo")
     args = ap.parse_args()
 
     prices_dir = config.PROCESSED_DATA_DIR
@@ -28,7 +29,7 @@ def main():
     val_prices = pd.read_csv(prices_dir / "val_prices.csv", index_col=0, parse_dates=True)
 
     # Training env: random 252-day episodes inside 2008-2018
-    # PPO: continuous weights (PortfolioEnv), DQN: pick 1 of 29 portfolios (DiscretePortfolioEnv)
+    # PPO/SAC: continuous weights (PortfolioEnv), DQN: discrete portfolio choices
     env_class = DiscretePortfolioEnv if args.algo == "dqn" else PortfolioEnv
 
     # instead of hardcoding  num_trading_days=252 use config.TRADING_DAYS_PER_YEAR
@@ -39,9 +40,12 @@ def main():
 
     if args.algo == "ppo":
         model = PPO("MlpPolicy", train_env, seed=SEED, device="cpu")
-    else:
+    elif args.algo == "dqn":
         model = DQN("MlpPolicy", train_env, seed=SEED, device="cpu",
                     buffer_size=100000, learning_starts=1000, exploration_fraction=0.2)
+    else:
+        model = SAC("MlpPolicy", train_env, seed=SEED, device="cpu",
+                    buffer_size=100000, learning_starts=1000)
 
     print(f"Started training {args.algo.upper()} ...")
     model.learn(total_timesteps=TIMESTEPS)  # stable_baselines3 built-in training loop !!!
