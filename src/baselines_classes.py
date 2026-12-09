@@ -64,7 +64,7 @@ class RandomWeights:
 
 
 # TESTing
-# Quick test: python -m src.data.baselines_classes   (run from the repo root)
+# Quick test: python -m src.baselines_classes   (run from the repo root)
 # env = PortfolioEnv(prices, "2008-01-01", "2019-01-01")
 # self,
 #         prices: pd.DataFrame, # no default - need to fill 
@@ -77,16 +77,20 @@ class RandomWeights:
 
 if __name__ == "__main__":
     import pandas as pd
-    from src.data import config
-    from src.data.env import PortfolioEnv
+    if __package__:
+        from .data import config
+        from .data.env import PortfolioEnv
+    else:
+        from data import config
+        from data.env import PortfolioEnv
 
     # without the index_col=0, Date is treated as if the 8th asset
-    prices = pd.read_csv(config.PROCESSED_DATA_DIR / "train_prices.csv", index_col=0, parse_dates=True)
+    prices = pd.read_csv(config.PROJECT_ROOT / "data" / "train.csv", index_col=0, parse_dates=True)
 
     # so policy is not in the env, so we need to pass it in
     # next: do it for the PPO etc...
     for policy in [BuyAndHold(), EqualWeight(21), RandomWeights()]:
-        env = PortfolioEnv(prices, "2008-01-01", "2019-01-01")
+        env = PortfolioEnv(prices, *config.TRAIN_SPLIT)
         env.reset(seed=0)
         done = False
         while not done:

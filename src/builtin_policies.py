@@ -1,14 +1,18 @@
 # use this:
-# python builtin_policies.py --algo ppo
-# python builtin_policies.py --algo dqn
+# python -m src.builtin_policies --algo ppo
+# python -m src.builtin_policies --algo dqn
 
 import argparse
 from datetime import datetime
 import os
 import pandas as pd
 from stable_baselines3 import DQN, PPO # can easily add more i think, but lets do research into how they work for the report
-from src.data import config
-from src.data.env import DiscretePortfolioEnv, PortfolioEnv
+if __package__:
+    from .data import config
+    from .data.env import DiscretePortfolioEnv, PortfolioEnv
+else:
+    from data import config
+    from data.env import DiscretePortfolioEnv, PortfolioEnv
 
 TIMESTEPS = 100000
 SEED = 42
@@ -19,7 +23,9 @@ def main():
     ap.add_argument("--algo", choices=["ppo", "dqn"], default="ppo")
     args = ap.parse_args()
 
-    train_prices = pd.read_csv(config.PROCESSED_DATA_DIR / "train_prices.csv", index_col=0, parse_dates=True)
+    prices_dir = config.PROJECT_ROOT / "data"
+    train_prices = pd.read_csv(prices_dir / "train.csv", index_col=0, parse_dates=True)
+    val_prices = pd.read_csv(prices_dir / "val.csv", index_col=0, parse_dates=True)
 
     # Training env: random 252-day episodes inside 2008-2018
     # PPO: continuous weights (PortfolioEnv), DQN: pick 1 of 29 portfolios (DiscretePortfolioEnv)
@@ -51,7 +57,6 @@ def main():
 
 
     ## TESTing PPO on validation --- sanity check
-    val_prices = pd.read_csv(config.PROCESSED_DATA_DIR / "val_prices.csv", index_col=0, parse_dates=True)
     val_start, val_end = config.VAL_SPLIT
     val_env = env_class(val_prices, val_start, val_end)
 
