@@ -1,6 +1,9 @@
 # Generated datasets
 /data/raw/
 /data/processed/
+/data/train.csv
+/data/val.csv
+/data/test.csv
 
 # Python caches
 __pycache__/
