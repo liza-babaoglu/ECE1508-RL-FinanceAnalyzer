@@ -1,9 +1,4 @@
-# Generated datasets
-/data/raw/
-/data/processed/
-/data/train.csv
-/data/val.csv
-/data/test.csv
+
 
 # Python caches
 __pycache__/
@@ -14,3 +9,8 @@ venv/
 env/
 __pycache__/
 *.pyc
+
+# 4-blend PPO outputs (made locally when you run it)
+/retrained/
+/reproduced/
+/refit_momentum.json
