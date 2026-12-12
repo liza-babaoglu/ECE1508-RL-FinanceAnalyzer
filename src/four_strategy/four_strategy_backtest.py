@@ -3,22 +3,21 @@
 GOAL: havae more buy-and-hold style fixed weights, helps the bear market situation. WORKED
 
 The portfolio = 4 sleeves, each starts with 25% of the money:
-    1. static    -> fixed weights = average of what PPO held on the training years (from train_ppo.py)
+    1. static    -> fixed weights = average PPO weights from four_strategy_ppo_train.py
     2. momentum  -> fixed weights from recent 63/126/252-day returns (coefficients from fit_momentum.py)
     3. drawdown  -> fixed weights: assets closer to their 252-day high get more
     4. ppo       -> the PPO agent, trading every 5 days
 
-## TODO add this to README
-use this (from src/):
-    python replay.py                                  # everything
-    python replay.py --case <fee case> --seed 0       # only some runs
+Run from the project root:
+    python -B -m src.four_strategy.four_strategy_backtest
+    python -B -m src.four_strategy.four_strategy_backtest --case original --seed 42
 """
 from argparse import ArgumentParser
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from ppo_policy import load_checkpoint, rollout
-from common import (CASE_RATES, PROTOCOL, ROOT, SEEDS, TICKERS, WINDOWS, bounds, cross_section, digest,
+from .four_strategy_ppo_rollout import load_checkpoint, rollout
+from .common import (CASE_RATES, PROTOCOL, ROOT, SEEDS, TICKERS, WINDOWS, bounds, cross_section, digest,
                     momentum_features, ppo_prices, price_panel, read_json, softmax, write_json)
 import numpy as np
 import pandas as pd
@@ -80,6 +79,8 @@ def risk_metrics(wealth):
     return float(wealth[-1] - 1), float(daily.mean() / daily.std(ddof=1) * np.sqrt(252)), float(drawdowns.max())
 
 
+
+
 def replay_model(job):
     record, scaler = job            #
     case, window = record["case"], record["window"]
@@ -103,6 +104,9 @@ def replay_model(job):
     results = []
     shares = PROTOCOL["starting_sleeve_shares"]      
 
+
+
+    # Run the model
     for period in ("val", "test"):
         # 1. PPO sleeve: run the agent through the period 
 
@@ -124,7 +128,7 @@ def replay_model(job):
 
         # weights of the 3 sleeves that trade once and then hold - ADD REFERENCES
         static_weights = {
-            "static": np.array(record["static_weights"]),           # average PPO holdings on TRAINING (train_ppo.py)
+            "static": np.array(record["static_weights"]),           # average PPO weights on training data
             "momentum": softmax(momentum_scores),                    # scores -> weights (positive, sum to 1)
             "drawdown": softmax(np.tanh(drawdown[signal_row])),      # tanh keeps scores in [-1, 1], then softmax
         }
@@ -152,6 +156,8 @@ def replay_model(job):
     return results
 
 
+
+# Pick parameters for the PPO
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--case", choices=CASE_RATES)
@@ -161,7 +167,7 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "reproduced")
 
     # which manifest to replay: the packaged one (default), or one we built from our own training
-    # e.g. --manifest retrained/manifest.json   (made by collect_runs.py)
+    # e.g. --manifest retrained/manifest.json (made by build_four_strategy_manifest.py)
     parser.add_argument("--manifest", type=Path, default=ROOT / "artifacts/manifest.json")
 
     # --no-check: skip comparing with expected/metrics.csv

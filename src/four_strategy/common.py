@@ -2,12 +2,11 @@
 
 from hashlib import sha256
 import json
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]  # AI helped
+from ..data.config import PROJECT_ROOT as ROOT
 
 
 # ------------------------------------------------------------------ 1. file helpers
@@ -134,7 +133,7 @@ def momentum_features(log_prices):
 
 
 def softmax(scores):
-    # Turn any scores into weights that are positive and sum to 1 (same idea as _action_to_weights in base_env.py).
+    # Turn scores into positive weights that sum to 1, as in four_strategy_portfolio_env.py.
     # subtracting the max first does not change the result, it only stops np.exp from overflowing.
     # 2works row by row (along the last axis), so it can do many days at once.
     exp = np.exp(scores - scores.max(axis=-1, keepdims=True))

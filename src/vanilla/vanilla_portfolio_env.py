@@ -3,35 +3,8 @@ import numpy as np
 import pandas as pd
 
 
-def build_portfolio_menu(num_assets: int):
-    """Build portfolios: single assets or 50/50 pairs or equal weight."""
 
-    if isinstance(num_assets, (bool, np.bool_)) or not isinstance(num_assets, (int, np.integer)) or num_assets < 1:
-        raise ValueError("num_assets must be a positive integer.")
 
-    portfolio_candidates = list(np.eye(num_assets, dtype=np.float64))
-
-    # Type 1: 50/50 pairs for every 2 assets
-    for first_asset_index in range(num_assets):
-        for second_asset_index in range(first_asset_index + 1, num_assets):
-            pair_weights = np.zeros(num_assets, dtype=np.float64)
-            pair_weights[first_asset_index] = 0.5
-            pair_weights[second_asset_index] = 0.5
-            portfolio_candidates.append(pair_weights)
-
-    # Type 2: Equal Weight
-    portfolio_candidates.append(
-        np.full(num_assets, 1.0 / num_assets, dtype=np.float64)
-    )
-
-    # Type 3: Unique assets, remove duplicates for the case of 1 or 2 assets.
-    unique_portfolios = []
-    for candidate_weights in portfolio_candidates:
-        if not any(np.array_equal(candidate_weights, existing_weights)
-                   for existing_weights in unique_portfolios):
-            unique_portfolios.append(candidate_weights)
-
-    return np.stack(unique_portfolios)
 
 
 class PortfolioEnv(gym.Env):
@@ -465,6 +438,38 @@ class PortfolioEnv(gym.Env):
 
         return observation.astype(np.float32)
 
+
+
+# For Discrete
+def build_portfolio_menu(num_assets: int):
+    """Build portfolios: single assets or 50/50 pairs or equal weight."""
+
+    if isinstance(num_assets, (bool, np.bool_)) or not isinstance(num_assets, (int, np.integer)) or num_assets < 1:
+        raise ValueError("num_assets must be a positive integer.")
+
+    portfolio_candidates = list(np.eye(num_assets, dtype=np.float64))
+
+    # Type 1: 50/50 pairs for every 2 assets
+    for first_asset_index in range(num_assets):
+        for second_asset_index in range(first_asset_index + 1, num_assets):
+            pair_weights = np.zeros(num_assets, dtype=np.float64)
+            pair_weights[first_asset_index] = 0.5
+            pair_weights[second_asset_index] = 0.5
+            portfolio_candidates.append(pair_weights)
+
+    # Type 2: Equal Weight
+    portfolio_candidates.append(
+        np.full(num_assets, 1.0 / num_assets, dtype=np.float64)
+    )
+
+    # Type 3: Unique assets, remove duplicates for the case of 1 or 2 assets.
+    unique_portfolios = []
+    for candidate_weights in portfolio_candidates:
+        if not any(np.array_equal(candidate_weights, existing_weights)
+                   for existing_weights in unique_portfolios):
+            unique_portfolios.append(candidate_weights)
+
+    return np.stack(unique_portfolios)
     
 class DiscretePortfolioEnv(PortfolioEnv):
 

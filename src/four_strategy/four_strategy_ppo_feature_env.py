@@ -1,14 +1,14 @@
 import numpy as np
 import pandas as pd
 import gymnasium as gym
-from base_env import PortfolioEnv
+from .four_strategy_portfolio_env import PortfolioEnv
 
 
 """
 NEW IDEA!! too much info so trying JUST 30day return?
 
 features:
-Instead of giving the agent the raw last 30 days of returns (like base_env.py does),
+Instead of giving the agent the raw last 30 days of returns (like four_strategy_portfolio_env.py does),
 
     1. 5-day return    = prices / prices 5 days ago  - 1   (last week)
     2. 20-day return   = prices / prices 20 days ago - 1   (last month)

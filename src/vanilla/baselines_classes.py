@@ -64,7 +64,7 @@ class RandomWeights:
 
 
 # TESTing
-# Quick test: python -m src.baselines_classes   (run from the repo root)
+# Quick test: python -m src.vanilla.baselines_classes (run from the project root)
 # env = PortfolioEnv(prices, "2008-01-01", "2019-01-01")
 # self,
 #         prices: pd.DataFrame, # no default - need to fill 
@@ -77,15 +77,11 @@ class RandomWeights:
 
 if __name__ == "__main__":
     import pandas as pd
-    if __package__:
-        from .data import config
-        from .data.env import PortfolioEnv
-    else:
-        from data import config
-        from data.env import PortfolioEnv
+    from ..data import config
+    from .vanilla_portfolio_env import PortfolioEnv
 
     # without the index_col=0, Date is treated as if the 8th asset
-    prices = pd.read_csv(config.PROJECT_ROOT / "data" / "train.csv", index_col=0, parse_dates=True)
+    prices = pd.read_csv(config.PROCESSED_DATA_DIR / "train_prices.csv", index_col=0, parse_dates=True)
 
     # so policy is not in the env, so we need to pass it in
     # next: do it for the PPO etc...
@@ -118,7 +114,6 @@ if __name__ == "__main__":
 
 # ON TRAINING YEARS:
 # reasonable:
-# (.venv) (base) lizababaoglu@Lizas-MacBook-Pro ECE1508-RL-FinanceAnalyzer % python -m src.data.baselines_classes
 # Buy-and-Hold final value: 1.567
 # Equal-Weight (21d) final value: 1.64
 # Random Weights final value: 0.157
@@ -139,7 +134,6 @@ if __name__ == "__main__":
 
 
 # ON VALIDATION YEARS:
-# (.venv) (base) lizababaoglu@Lizas-MacBook-Pro ECE1508-RL-FinanceAnalyzer % python -m src.data.baselines_classes
 # Buy-and-Hold final value: 1.336
 # Equal-Weight (21d) final value: 1.376
 # Random Weights final value: 1.045

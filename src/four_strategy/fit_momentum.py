@@ -2,7 +2,7 @@
 from argparse import ArgumentParser
 from pathlib import Path
 
-from common import (CASE_RATES, ROOT, SEEDS, WINDOWS, bounds, momentum_features, ppo_prices,
+from .common import (CASE_RATES, ROOT, SEEDS, WINDOWS, bounds, momentum_features, ppo_prices,
                     read_json, softmax, write_json)
 import numpy as np
 import pandas as pd
@@ -13,16 +13,33 @@ BLOCK = 126
 PENALTY = .08
 
 
+# NOTE: The momentum basically use past data to decide how important each of the three momentum signals are. 
+# The optimization is to find the best coefficients for each signal that maximize the expected growth.
+
+
+
+
+# Func used for optimization
 def objective(coefs, x, growth, rate, prior):
-    # three momentum signals(63, 126, 252) into one score
+
+
+    # Find out what's the weight based on coefs.
     weights = softmax(x @ coefs)
 
-    # fees based on distance from equal weight
+    # Calculate the growth and fee for each profolio
     distance = weights - 1 / weights.shape[1]
     expected = (weights * growth).sum(axis=1)
     net_fee_factor = 1 - rate * np.abs(distance).sum(axis=1)
 
+
+    # NOTE: Some really complicated math overhere
+    # Don't change unless you know what you are doing.
+
     difference = coefs - prior
+
+    # Value has 2 parts, we are trying to minimize the value(maxmize the growth)
+    # 1. negative log of expected growth adjusted for fees, so the higher the growth, the lower the value
+    # 2. Penalty for coef which are too far from prior
     value = -np.log(net_fee_factor * expected).mean() + PENALTY * (difference @ difference) / 2
 
     # Trace the gradient back from portfolio weights through softmax to the coefficients.
@@ -33,6 +50,9 @@ def objective(coefs, x, growth, rate, prior):
     return value, gradient
 
 
+# Func used for finding the best coefs for each momentum signal(maxmize the growth)
+# features: performance of each profolio
+# growth: forward growth of each profolio
 def fit(window, rates):
     start, end = bounds(window, "train")
     panel = ppo_prices(window, "train")
@@ -47,16 +67,24 @@ def fit(window, rates):
 
     x = features[mask]
     growth = growth[mask]
+
+
     # Measure forward growth relative to equal-weight buy-and-hold from the same date.
     growth /= growth.mean(axis=1, keepdims=True)
     width = min(BLOCK, len(x))
     prior = np.full(3, .7 / 3)
     models = []
+
+    
     for seed in SEEDS:
         # do the resample
         rng = np.random.default_rng(seed)
         starts = rng.integers(len(x) - width + 1, size=int(np.ceil(len(x) / width)))
         block = (starts[:, None] + np.arange(width)).ravel()[:len(x)]
+
+
+        # NOTE: Optimization
+        # Find the best coefficients for each momentum signal that maxmize the growth.
         result = minimize(objective, prior, args=(x[block], growth[block], sum(rates) / 10_000, prior),
                           method="L-BFGS-B", jac=True, bounds=[(-.8, 1.)] * len(prior))
         if not result.success:
