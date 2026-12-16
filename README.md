@@ -175,3 +175,16 @@ for name, algorithm, env_class, path in saved:
     print(name, 'net return:', format(metrics['total_return'], '+.2%'), 'Sharpe:', format(metrics['sharpe'], '.3f'))
 "
 ~~~
+
+## Demo
+
+Run [demo.py](demo.py) from the repository root.
+
+~~~sh
+python -B demo.py
+~~~
+
+The demo uses bundled prices and saved checkpoints. It prints validation and
+test results for one four-sleeve model and test results for standalone PPO,
+SAC, and DQN. The table shows net return, buy-and-hold return, annualized
+Sharpe, and maximum drawdown.
