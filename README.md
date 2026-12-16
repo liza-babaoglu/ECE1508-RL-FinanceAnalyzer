@@ -85,17 +85,17 @@ are saved in `runs/<algo>/<timestamp>/` with the selected model
 ## Train and test one four-sleeve configuration
 
 This example trains one PPO policy at 10 bps on the original split with seed
-42, fits momentum for that fee and window, builds the manifest, and backtests
+42, fits momentum for that fee and window, builds the manifest, and tests
 the selected checkpoint. The example uses `retrained/single/` for its outputs.
 
 ~~~sh
 python -B -m src.four_strategy.four_strategy_ppo_train --case original --window original --seed 42 --output retrained/single/checkpoints
 python -B -m src.four_strategy.fit_momentum --case original --window original --output retrained/single/refit_momentum.json
 python -B -m src.four_strategy.build_four_strategy_manifest --runs retrained/single/checkpoints --momentum retrained/single/refit_momentum.json --output retrained/single/manifest.json
-python -B -m src.four_strategy.four_strategy_backtest --manifest retrained/single/manifest.json --no-check --case original --window original --seed 42 --workers 1 --output reproduced/single
+python -B -m src.four_strategy.four_strategy_test --manifest retrained/single/manifest.json --no-check --case original --window original --seed 42 --workers 1 --output reproduced/single
 ~~~
 
-The backtest writes two rows to `reproduced/single/metrics.csv`, one for
+The test writes two rows to `reproduced/single/metrics.csv`, one for
 validation and one for test. Use a new training output path if repeating the
 same fee, window, and seed.
 
@@ -116,7 +116,7 @@ python -B -m src.four_strategy.four_strategy_report --workers 4 --format both
 ~~~
 
 The sweep covers **4 fee settings × 4 windows × 8 seeds = 128 runs**. It fits
-momentum, builds the manifest, backtests all selected checkpoints, and reports
+momentum, builds the manifest, tests all selected checkpoints, and reports
 the fee-by-window summary. `--format both` prints the summary and saves it as
 a CSV. Use `terminal` or `csv` for a single summary format.
 
@@ -141,7 +141,7 @@ original path.
 This example replays the packaged 10 bps model for the original split and seed 42.
 
 ~~~sh
-python -B -m src.four_strategy.four_strategy_backtest --manifest runs/four_strategy/manifest.json --no-check --case original --window original --seed 42 --workers 1 --output reproduced/saved-example
+python -B -m src.four_strategy.four_strategy_test --manifest runs/four_strategy/manifest.json --no-check --case original --window original --seed 42 --workers 1 --output reproduced/saved-example
 ~~~
 
 Open `reproduced/saved-example/metrics.csv` for the validation and test results.
