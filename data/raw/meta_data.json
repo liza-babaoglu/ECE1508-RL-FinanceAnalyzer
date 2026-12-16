@@ -12,7 +12,7 @@
   "end_date": "2026-01-01",
   "interval": "1d",
   "auto_adjust": true,
-  "download_at": "2026-11-05T01:22:44.333073+00:00",
+  "download_at": "2026-12-12T04:45:00.091117+00:00",
   "yf_version": "1.7.0",
   "data_file": "data/raw/raw_data.csv"
 }

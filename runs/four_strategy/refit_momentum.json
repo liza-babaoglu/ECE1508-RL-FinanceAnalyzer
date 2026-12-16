@@ -1,0 +1,1282 @@
+[
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.16417601462182443,
+      -0.531683519509495,
+      -0.6629830202441596
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.12749199187367383,
+      -0.5526162789634391,
+      -0.6581749569421651
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.12076477001780075,
+      -0.5485541736691057,
+      -0.7049873398363182
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.34798776941823384,
+      -0.4348912164238312,
+      -0.5003861352997043
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.19612599857310173,
+      -0.4294390199718221,
+      -0.5905981793432894
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.12296686695334594,
+      -0.5570571716692952,
+      -0.632328675782674
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.05389089332999576,
+      -0.6457352788843579,
+      -0.5807724773217071
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2013_2014",
+    "seed": 49,
+    "momentum_coefficients": [
+      -0.123742433471149,
+      -0.5616692492389431,
+      -0.709223542612816
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 42,
+    "momentum_coefficients": [
+      -0.0065103869928518805,
+      -0.25486426577258925,
+      -0.1183144978636609
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 43,
+    "momentum_coefficients": [
+      -0.3019089086893019,
+      -0.18140149022643545,
+      -0.012142417316979324
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 44,
+    "momentum_coefficients": [
+      -0.15718344567724046,
+      -0.20003671424997121,
+      -0.10385405192772668
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 45,
+    "momentum_coefficients": [
+      -0.21042497384789158,
+      -0.014563154136000688,
+      0.25183479063289915
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.18276405632352768,
+      -0.0330213736776559,
+      -0.12178566509153718
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 47,
+    "momentum_coefficients": [
+      -0.14761342463753802,
+      -0.3486054231864861,
+      -0.0179524315069997
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.23367005426682735,
+      -0.037070069827441154,
+      0.14669883881249698
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2015_2016",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.06794864991270842,
+      -0.18448135280793165,
+      -0.13397126538591134
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.13612463238649708,
+      -0.20937832214346505,
+      -0.053601601786397356
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10143177251600843,
+      -0.17021566205166222,
+      -0.07246861828667933
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.17250755479593893,
+      0.04096657318639707,
+      0.19857191829807347
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.17432336737161658,
+      0.18348125735814444,
+      0.027658341692672735
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.3291969749097656,
+      0.12577149264441684,
+      0.15904215121523094
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.16748308195116224,
+      -0.19322319727168755,
+      -0.1877118186168111
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.12590803631995445,
+      0.023750841209514248,
+      0.005373215492630994
+    ]
+  },
+  {
+    "case": "original",
+    "window": "2017_2018",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.01721238266031839,
+      -0.07083721092357571,
+      0.040701783471800174
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.18238689353801027,
+      0.1649623818020317,
+      0.4593903935496506
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.1018911751960207,
+      -0.015144688597143142,
+      0.07052730360200635
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.1923135204763899,
+      0.11608170231673301,
+      0.2191373825766862
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.07585399341873049,
+      0.15512509375836794,
+      0.39866108506678644
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.05302253023406428,
+      0.008925748587430954,
+      0.3055831031395417
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.18326565712798082,
+      0.16426267878907388,
+      0.40909844485225694
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.16744332614256424,
+      0.15688767797650355,
+      0.3231850501446445
+    ]
+  },
+  {
+    "case": "original",
+    "window": "original",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.14613074558856867,
+      -0.035828851250748264,
+      0.03208123072100122
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.1645819842589501,
+      -0.5329879073578296,
+      -0.6658035839880094
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.12729965308403343,
+      -0.5536649435547732,
+      -0.6611783203333995
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.1210869466449101,
+      -0.5497851033264503,
+      -0.7080697663762162
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.348071526254339,
+      -0.4365736508368879,
+      -0.5063933295879275
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.19701793274299279,
+      -0.430699879328946,
+      -0.5943189836640523
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.12308588440555072,
+      -0.558237898148604,
+      -0.634801654460508
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.05583689885573434,
+      -0.6467984024648306,
+      -0.5824407423250524
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2013_2014",
+    "seed": 49,
+    "momentum_coefficients": [
+      -0.12461871566956557,
+      -0.5626929025700657,
+      -0.7115175368856689
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 42,
+    "momentum_coefficients": [
+      -0.007449091559342489,
+      -0.25712986704134705,
+      -0.12185099979595541
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 43,
+    "momentum_coefficients": [
+      -0.30572328200201315,
+      -0.18349935472364565,
+      -0.01299843155228436
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 44,
+    "momentum_coefficients": [
+      -0.15903467057646872,
+      -0.20213194491945194,
+      -0.10665643861947946
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 45,
+    "momentum_coefficients": [
+      -0.21187832541085921,
+      -0.014440078125987797,
+      0.25578355288216315
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.18719540270342575,
+      -0.032996825035906126,
+      -0.12624581201805957
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 47,
+    "momentum_coefficients": [
+      -0.15051126244747323,
+      -0.3514744051923565,
+      -0.020029433811856904
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.23728253341527794,
+      -0.037796091426702524,
+      0.14803713069810673
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2015_2016",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.06792681027032252,
+      -0.186916124581911,
+      -0.13674466305291766
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.1365989109113231,
+      -0.21265547148171607,
+      -0.05715277595149174
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10212161565589203,
+      -0.17253124831120928,
+      -0.07573311843090329
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.17494197447585813,
+      0.043091838713246615,
+      0.20219133246925708
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.17629768399039145,
+      0.18555136649482484,
+      0.029574225337060736
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.3330712454883394,
+      0.12863882111445157,
+      0.16170696506117027
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.1683535490559818,
+      -0.19567003525597426,
+      -0.19407864205073463
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.12912767767572775,
+      0.02518575101851415,
+      0.005996453786648349
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "2017_2018",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.01756611808477646,
+      -0.07368561633557873,
+      0.04144182239359088
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.1843272577815354,
+      0.16734117916407576,
+      0.4621913179983062
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10429746634188593,
+      -0.0142560881735768,
+      0.07338660541901376
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.1955363450431959,
+      0.1187425249054449,
+      0.22210925001928342
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.07716265908684238,
+      0.15759238120156982,
+      0.4018414652691155
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.05378205394863574,
+      0.009598665724931094,
+      0.31013758143147985
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.1854637237163995,
+      0.16690353307994404,
+      0.41202588619836766
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.1692031465541198,
+      0.15924232402950886,
+      0.32611291988107993
+    ]
+  },
+  {
+    "case": "commission_slippage",
+    "window": "original",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.14990192466494734,
+      -0.03508118423046143,
+      0.033294144815809966
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.16467951752448265,
+      -0.5333004407396965,
+      -0.6664785088667514
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.1272623871071117,
+      -0.5539124796677202,
+      -0.6619114507062245
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.12116746835693157,
+      -0.5500784269705595,
+      -0.7088073974247968
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.348097278414886,
+      -0.43697104173614165,
+      -0.507821574439946
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.1972303344053935,
+      -0.43099852164935354,
+      -0.5952108922983405
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.12311975639027249,
+      -0.5585233158635644,
+      -0.6353939022250467
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.056302014857766224,
+      -0.6470522002109268,
+      -0.582839287164112
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2013_2014",
+    "seed": 49,
+    "momentum_coefficients": [
+      -0.12482765763603441,
+      -0.5629376119951214,
+      -0.7120657263980474
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 42,
+    "momentum_coefficients": [
+      -0.007673478158150295,
+      -0.25767105669187956,
+      -0.1227050621785706
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 43,
+    "momentum_coefficients": [
+      -0.3066344310344329,
+      -0.18400423088687892,
+      -0.013203050669848627
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 44,
+    "momentum_coefficients": [
+      -0.15947619452325335,
+      -0.2026333840596326,
+      -0.1073367558043754
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 45,
+    "momentum_coefficients": [
+      -0.21223241971786744,
+      -0.014404006009973092,
+      0.25671345049558647
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.18825412631080946,
+      -0.03299620922878268,
+      -0.12731530580228498
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 47,
+    "momentum_coefficients": [
+      -0.15120459028712263,
+      -0.3521607763014235,
+      -0.02053049871072267
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.23815170427793714,
+      -0.03797201989518891,
+      0.14835052500773924
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2015_2016",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.06791775525177446,
+      -0.18749624211250104,
+      -0.13741887064895467
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.13670535833889996,
+      -0.21343803640205053,
+      -0.058023910726567506
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10228244023119448,
+      -0.17308114851284148,
+      -0.07652424902622376
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.17552571832336983,
+      0.04360325956727579,
+      0.2030530503207102
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.17675863244846451,
+      0.18605223695999548,
+      0.030052825310177337
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.33400103595676756,
+      0.12932410513484655,
+      0.16234527014720024
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.16855613144280876,
+      -0.19625582886225576,
+      -0.1956055090983669
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.1298964193536163,
+      0.02553060233703692,
+      0.006153242164551728
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "2017_2018",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.017674954946226885,
+      -0.07435948496867668,
+      0.04164007144479141
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.18479354138455314,
+      0.16791162464386392,
+      0.46285844292665174
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.104864509191129,
+      -0.014035322605103895,
+      0.07407868219207918
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.1963080705150206,
+      0.11937872152986732,
+      0.22281907651368227
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.0774761535954417,
+      0.15818455162437633,
+      0.4025999208842741
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.05396430023295336,
+      0.009761272461183286,
+      0.31122488996248326
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.18598934020496,
+      0.16753464082023856,
+      0.4127250712874459
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.1695976087867219,
+      0.15981193437272856,
+      0.32681165758896463
+    ]
+  },
+  {
+    "case": "slippage",
+    "window": "original",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.1507913602755458,
+      -0.03488270975108298,
+      0.03352182647264148
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.1647482217017313,
+      -0.5335208799134747,
+      -0.6669543416817233
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.12723541927062731,
+      -0.5540868323023745,
+      -0.6624299705332142
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.1212242097395292,
+      -0.550285321832597,
+      -0.7093273952256899
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.3480307784755859,
+      -0.4372976883812135,
+      -0.5087981019197054
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.1973809255381875,
+      -0.4312094489189034,
+      -0.5958400672105665
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.12314353377976006,
+      -0.5587250905633006,
+      -0.6358113780330296
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.05662986178416086,
+      -0.6472312765626275,
+      -0.5831204404528608
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2013_2014",
+    "seed": 49,
+    "momentum_coefficients": [
+      -0.12497495445801485,
+      -0.5631102178051366,
+      -0.712452330620774
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 42,
+    "momentum_coefficients": [
+      -0.007831928097180535,
+      -0.2580535238420016,
+      -0.12330767020735005
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 43,
+    "momentum_coefficients": [
+      -0.3072772576977121,
+      -0.18436101203233948,
+      -0.013346713023196939
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 44,
+    "momentum_coefficients": [
+      -0.15985445792093853,
+      -0.202904984148404,
+      -0.1077290815361294
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 45,
+    "momentum_coefficients": [
+      -0.21248134939656232,
+      -0.014379225583982674,
+      0.25737162922180007
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.18900153392138638,
+      -0.0329977460035441,
+      -0.1280685137041529
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 47,
+    "momentum_coefficients": [
+      -0.15169485847436665,
+      -0.3526452861550658,
+      -0.02088867732213292
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 48,
+    "momentum_coefficients": [
+      -0.23876564703856243,
+      -0.038096829772618246,
+      0.14857084743642177
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2015_2016",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.06791977651921666,
+      -0.1878523042242736,
+      -0.13797979062955174
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.1367750715234488,
+      -0.21399033169473647,
+      -0.05864692325352146
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10239566458147042,
+      -0.1734690475894936,
+      -0.0770837031251307
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.17593667343378308,
+      0.04396555562319663,
+      0.2036612741398302
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.1770838281233803,
+      0.18640568034703525,
+      0.030391938110593552
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.33465811527831224,
+      0.12980857576606245,
+      0.1627960316158722
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.1686984819960499,
+      -0.19666986941536638,
+      -0.1966828170063555
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.13043869091366478,
+      0.025774428511749835,
+      0.006264472462890995
+    ]
+  },
+  {
+    "case": "free",
+    "window": "2017_2018",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.0177291798654376,
+      -0.07484613189750643,
+      0.04173315942061802
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 42,
+    "momentum_coefficients": [
+      0.18512277594599014,
+      0.16831360330258283,
+      0.4633291828506052
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 43,
+    "momentum_coefficients": [
+      0.10526390736684649,
+      -0.013877578440135567,
+      0.07456740917098399
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 44,
+    "momentum_coefficients": [
+      0.19685328647125633,
+      0.11982876888850394,
+      0.22331858930714632
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 45,
+    "momentum_coefficients": [
+      0.07769775286517976,
+      0.15860252110045076,
+      0.4031348193277562
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 46,
+    "momentum_coefficients": [
+      0.054092990927523524,
+      0.009875909370565216,
+      0.3119917180112793
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 47,
+    "momentum_coefficients": [
+      0.18636088360598183,
+      0.16797987218774588,
+      0.413217960739888
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 48,
+    "momentum_coefficients": [
+      0.1698786781473599,
+      0.16021462935820321,
+      0.3273069535019697
+    ]
+  },
+  {
+    "case": "free",
+    "window": "original",
+    "seed": 49,
+    "momentum_coefficients": [
+      0.15142729140929445,
+      -0.03475033929743578,
+      0.03374289635463922
+    ]
+  }
+]
